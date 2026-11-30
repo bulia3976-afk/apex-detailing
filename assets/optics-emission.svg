@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+  <defs>
+    <radialGradient id="glass">
+      <stop stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset=".34" stop-color="#fbfdff" stop-opacity=".88"/>
+      <stop offset=".72" stop-color="#e6f1fc" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#dceafa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#f8fbff" stop-opacity=".53"/>
+      <stop offset=".5" stop-color="#e4effa" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#dceafa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cutoff">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset=".72" stop-color="#f7fbff" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#e8f3ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="scatter" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="2.8"/>
+    </filter>
+    <g id="projector">
+      <ellipse rx="36" ry="28" fill="url(#halo)"/>
+      <ellipse rx="18" ry="15" fill="url(#glass)"/>
+      <path d="M-14 2Q-3 -7 14 -5" fill="none" stroke="url(#cutoff)" stroke-width="5" filter="url(#scatter)"/>
+      <path d="M-13 2Q-3 -6 13 -5" fill="none" stroke="url(#cutoff)" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="925" cy="499" rx="68" ry="45" transform="rotate(-37 925 499)" fill="url(#halo)" opacity=".46"/>
+  <ellipse cx="293" cy="482" rx="49" ry="22" transform="rotate(-53 293 482)" fill="url(#halo)" opacity=".34"/>
+  <use href="#projector" transform="translate(943 479) rotate(-32)"/>
+  <use href="#projector" transform="translate(918 525) rotate(-32) scale(.92)" opacity=".83"/>
+  <use href="#projector" transform="translate(311 468) rotate(-53) scale(.78 .65)"/>
+  <use href="#projector" transform="translate(287 505) rotate(-53) scale(.72 .57)" opacity=".82"/>
+</svg>
